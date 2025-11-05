@@ -73,6 +73,7 @@ gv_links <- df %>%
 
 View(gv_links)
 
+write.csv(gv_links, "./gv_links.csv")
 
 ######################
 ## DOWNLOAD GV pdfs ##
